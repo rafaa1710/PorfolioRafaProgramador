@@ -8,6 +8,7 @@ import Project from "./Project.astro";
 import Formacion from "./Formacion.astro";
 import Contacto from "./Contacto.astro";
 import Instagram from "../icons/Instagram.astro";
+const showInstagram = false;
 const { lang = "es" } = Astro.props;
 const en = lang === "en";
 const copy = en ? {
@@ -16,7 +17,7 @@ const copy = en ? {
  intro:"Advanced Vocational Training specialized in software development, web and mobile applications, databases, and programming.",
  projects:"View projects ↓",write:"Write to me",social:"Social media",trajectory:"Career",experience:"Experience building solutions",
  experienceIntro:"I have contributed to real products, from hardware-connected platforms to enterprise management systems.",selected:"Selected work",
- featured:"Featured projects",projectsIntro:"Two examples of how I turn complex requirements into complete, maintainable applications.",
+ featured:"Featured projects",projectsIntro:"Examples of how I turn complex requirements into complete, maintainable applications.",
  learning:"Continuous learning",education:"Education and certifications"
 } : {
  available:"Disponible para nuevas oportunidades",role:"Desarrollador de Software Full Stack",title:"Rafael García desarrollador de productos digitales ",accent:"modernos, rápidos y pensados para crecer.",
@@ -39,7 +40,7 @@ const copy = en ? {
     <p class="mt-2 text-lg leading-relaxed text-white/65 sm:text-xl">{copy.intro}</p>
    </div>
    <div class="mt-9 flex flex-wrap gap-3"><a href="#proyectos" class="rounded-full bg-yellow-200 px-6 py-3 font-semibold !text-black transition hover:-translate-y-0.5 hover:bg-yellow-100">{copy.projects}</a><a href="#contacto" class="rounded-full border border-white/15 bg-white/5 px-6 py-3 font-semibold transition hover:border-white/30 hover:bg-white/10">{copy.write}</a></div>
-   <nav class="mt-8 flex flex-wrap gap-5 text-sm text-white/55" aria-label={copy.social}><a class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 transition-all duration-200 hover:-translate-y-1 hover:border-white/20 hover:bg-white/10 hover:text-white hover:shadow-lg hover:shadow-black/20" href="https://www.linkedin.com/in/rafael-g-677988153/" target="_blank" rel="noreferrer"><Linkedin class="size-5"/>LinkedIn</a><a class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 transition-all duration-200 hover:-translate-y-1 hover:border-white/20 hover:bg-white/10 hover:text-white hover:shadow-lg hover:shadow-black/20" href="https://github.com/rafaa1710" target="_blank" rel="noreferrer"><GitHub class="size-5"/>GitHub</a><a
+   <nav class="mt-8 flex flex-wrap gap-5 text-sm text-white/55" aria-label={copy.social}><a class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 transition-all duration-200 hover:-translate-y-1 hover:border-white/20 hover:bg-white/10 hover:text-white hover:shadow-lg hover:shadow-black/20" href="https://www.linkedin.com/in/rafael-g-677988153/" target="_blank" rel="noreferrer"><Linkedin class="size-5"/>LinkedIn</a><a class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 transition-all duration-200 hover:-translate-y-1 hover:border-white/20 hover:bg-white/10 hover:text-white hover:shadow-lg hover:shadow-black/20" href="https://github.com/rafaa1710" target="_blank" rel="noreferrer"><GitHub class="size-5"/>GitHub</a>{showInstagram && <a
     class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 transition-all duration-200 hover:-translate-y-1 hover:border-white/20 hover:bg-white/10 hover:text-white hover:shadow-lg hover:shadow-black/20"
     href="https://www.instagram.com/rafappcrea?stkn=eXo3OHZvbjVlZ2t2&utm_source=qr"
     target="_blank"
@@ -47,7 +48,7 @@ const copy = en ? {
   >
     <Instagram class="size-5"/>
     Instagram
-  </a><a class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 transition-all duration-200 hover:-translate-y-1 hover:border-white/20 hover:bg-white/10 hover:text-white hover:shadow-lg hover:shadow-black/20" href="#contacto"><Mail class="size-5"/>Email</a></nav>
+  </a>}<a class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 transition-all duration-200 hover:-translate-y-1 hover:border-white/20 hover:bg-white/10 hover:text-white hover:shadow-lg hover:shadow-black/20" href="#contacto"><Mail class="size-5"/>Email</a></nav>
   </div>
  </SectionContainer>
  <SectionContainer id="experiencia"><p class="eyebrow">{copy.trajectory}</p><h2 class="section-title">{copy.experience}</h2><p class="section-intro">{copy.experienceIntro}</p><div class="mt-12"><Experience lang={lang}/></div></SectionContainer>

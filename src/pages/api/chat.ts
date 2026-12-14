@@ -6,6 +6,7 @@ import skills from "../../data/skills.md?raw";
 import trasterush from "../../data/projects/trasterush.md?raw";
 import bdiCompany from "../../data/projects/bdi-company.md?raw";
 import cinelog from "../../data/projects/cinelog.md?raw";
+import limpama from "../../data/projects/limpama.md?raw";
 export const prerender = false;
 
 const ai = new GoogleGenAI({
@@ -32,6 +33,8 @@ ${trasterush}
 ${bdiCompany}
 
 ${cinelog}
+
+${limpama}
 
 User question:
 ${message}
